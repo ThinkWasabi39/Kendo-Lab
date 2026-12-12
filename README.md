@@ -1,3 +1,4 @@
+
 <img width="1912" height="1071" alt="スクリーンショット 2026-12-12 095018" src="https://github.com/user-attachments/assets/506e381a-f3b5-49de-af57-9f625fe9f78c" />
 ★Kendo-Lab★ 🥋
 
@@ -55,3 +56,4 @@ Kendo-Labは、剣道の上達を支援するWebアプリケーションです�
 「このコードはどういう意味か」「データの流れや構成はどうなっているのか」を分からないなりに
 AIに説明させながら理解しようと取り組みました。AIを活用して実装を進められる一方、
 仕組みを自分自身で把握していくことの必要性も実感しました。
+<img width="1917" height="1078" alt="スクリーンショット 2026-12-12 095037" src="https://github.com/user-attachments/assets/a2be71f6-245a-48df-8375-bb30efa4e50e" />
